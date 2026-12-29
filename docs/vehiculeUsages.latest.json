@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-28T16:57:12.303Z",
+  "timestamp": "2026-12-29T00:55:37.365Z",
   "totalVehicles": 601,
   "vehicles": {
     "FTK9767": {
       "position": {
-        "lat": 45.500981,
-        "lon": -73.619901
+        "lat": 45.500905,
+        "lon": -73.619965
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -53,33 +53,33 @@
     },
     "FTK6913": {
       "position": {
-        "lat": 45.457914,
-        "lon": -73.568107
+        "lat": 45.460157,
+        "lon": -73.587546
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 50,
-      "lastUpdateReason": "position 9029m"
+      "lastEnergyLevel": 46,
+      "lastUpdateReason": "position 1537m"
     },
     "FTK8568": {
       "position": {
-        "lat": 45.534959,
-        "lon": -73.576729
+        "lat": 45.547559,
+        "lon": -73.590662
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 75,
-      "lastUpdateReason": "position 155m"
+      "lastEnergyLevel": 72,
+      "lastUpdateReason": "position 1772m"
     },
     "FTK9844": {
       "position": {
-        "lat": 45.523616,
-        "lon": -73.552568
+        "lat": 45.524021,
+        "lon": -73.59869
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 196,
-      "lastUpdateReason": "position 1528m"
+      "lastEnergyLevel": 187,
+      "lastUpdateReason": "position 3593m"
     },
     "FTL1468": {
       "position": {
@@ -93,8 +93,8 @@
     },
     "FTN1442": {
       "position": {
-        "lat": 45.48196,
-        "lon": -73.57472
+        "lat": 45.481978,
+        "lon": -73.574742
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -103,13 +103,13 @@
     },
     "FTK9413": {
       "position": {
-        "lat": 45.457155,
-        "lon": -73.564552
+        "lat": 45.459324,
+        "lon": -73.568157
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 441,
-      "lastUpdateReason": "position 4249m"
+      "lastEnergyLevel": 415,
+      "lastUpdateReason": "position 370m"
     },
     "FTL2069": {
       "position": {
@@ -123,23 +123,23 @@
     },
     "FTL1537": {
       "position": {
-        "lat": 45.546388,
-        "lon": -73.573642
+        "lat": 45.546068,
+        "lon": -73.574621
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 283,
-      "lastUpdateReason": "position 339m"
+      "lastEnergyLevel": 445,
+      "lastUpdateReason": "energie 162%"
     },
     "FTL1341": {
       "position": {
-        "lat": 45.502012,
-        "lon": -73.572875
+        "lat": 45.47322,
+        "lon": -73.631554
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 273,
-      "lastUpdateReason": "position 7684m"
+      "lastEnergyLevel": 257,
+      "lastUpdateReason": "position 5583m"
     },
     "FTL1414": {
       "position": {
@@ -163,23 +163,23 @@
     },
     "FTL9090": {
       "position": {
-        "lat": 45.53869,
-        "lon": -73.581724
+        "lat": 45.550722,
+        "lon": -73.594813
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 154,
-      "lastUpdateReason": "position 454m"
+      "lastEnergyLevel": 122,
+      "lastUpdateReason": "position 1682m"
     },
     "FTL1362": {
       "position": {
-        "lat": 45.513923,
-        "lon": -73.574354
+        "lat": 45.514559,
+        "lon": -73.572621
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 136,
-      "lastUpdateReason": "position 5681m"
+      "lastEnergyLevel": 118,
+      "lastUpdateReason": "position 152m"
     },
     "FTL1869": {
       "position": {
@@ -193,8 +193,8 @@
     },
     "FTK9425": {
       "position": {
-        "lat": 45.54599,
-        "lon": -73.569607
+        "lat": 45.545894,
+        "lon": -73.569586
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -203,33 +203,33 @@
     },
     "FTL8730": {
       "position": {
-        "lat": 45.498481,
-        "lon": -73.647406
+        "lat": 45.498425,
+        "lon": -73.647372
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 349,
-      "lastUpdateReason": "position 876m"
+      "lastEnergyLevel": 323,
+      "lastUpdateReason": "energie 26%"
     },
     "FTL1282": {
       "position": {
-        "lat": 45.523505,
-        "lon": -73.571381
+        "lat": 45.516868,
+        "lon": -73.572245
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 180,
-      "lastUpdateReason": "position 2035m"
+      "lastEnergyLevel": 164,
+      "lastUpdateReason": "position 741m"
     },
     "FTL1879": {
       "position": {
-        "lat": 45.534107,
-        "lon": -73.573642
+        "lat": 45.535526,
+        "lon": -73.573418
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 345,
-      "lastUpdateReason": "position 614m"
+      "lastEnergyLevel": 302,
+      "lastUpdateReason": "position 159m"
     },
     "FTL1872": {
       "position": {
@@ -253,23 +253,23 @@
     },
     "FTL1477": {
       "position": {
-        "lat": 45.48011,
-        "lon": -73.626416
+        "lat": 45.548711,
+        "lon": -73.621622
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 256,
-      "lastUpdateReason": "position 223m"
+      "lastEnergyLevel": 206,
+      "lastUpdateReason": "position 7637m"
     },
     "FTL2065": {
       "position": {
-        "lat": 45.55351,
-        "lon": -73.610665
+        "lat": 45.537326,
+        "lon": -73.57176
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 71,
-      "lastUpdateReason": "energie 25%"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "position 3524m"
     },
     "FTK6842": {
       "position": {
@@ -283,8 +283,8 @@
     },
     "FTL1315": {
       "position": {
-        "lat": 45.55458,
-        "lon": -73.617895
+        "lat": 45.554575,
+        "lon": -73.617894
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -293,23 +293,23 @@
     },
     "FTL2042": {
       "position": {
-        "lat": 45.531576,
-        "lon": -73.591937
+        "lat": 45.518446,
+        "lon": -73.574061
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 376,
-      "lastUpdateReason": "position 2141m"
+      "lastEnergyLevel": 350,
+      "lastUpdateReason": "position 2018m"
     },
     "FTL9083": {
       "position": {
-        "lat": 45.50832,
-        "lon": -73.619531
+        "lat": 45.552783,
+        "lon": -73.621646
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 289,
-      "lastUpdateReason": "position 3449m"
+      "lastEnergyLevel": 275,
+      "lastUpdateReason": "position 4947m"
     },
     "FTL1256": {
       "position": {
@@ -333,23 +333,23 @@
     },
     "FTK9603": {
       "position": {
-        "lat": 45.555456,
-        "lon": -73.549144
+        "lat": 45.553619,
+        "lon": -73.570605
       },
-      "lastUpdate": "2026-12-27T15:40:42.504Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 236,
-      "lastUpdateReason": "position 4243m"
+      "lastEnergyLevel": 227,
+      "lastUpdateReason": "position 1683m"
     },
     "FTK9122": {
       "position": {
-        "lat": 45.534018,
-        "lon": -73.585242
+        "lat": 45.532645,
+        "lon": -73.62484
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 484,
-      "lastUpdateReason": "position 160m"
+      "lastEnergyLevel": 474,
+      "lastUpdateReason": "position 3088m"
     },
     "FTK9467": {
       "position": {
@@ -373,8 +373,8 @@
     },
     "FTL9887": {
       "position": {
-        "lat": 45.497575,
-        "lon": -73.620481
+        "lat": 45.497568,
+        "lon": -73.620548
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -393,13 +393,13 @@
     },
     "FTL1994": {
       "position": {
-        "lat": 45.522195,
-        "lon": -73.594401
+        "lat": 45.530073,
+        "lon": -73.585817
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 270,
-      "lastUpdateReason": "position 3945m"
+      "lastEnergyLevel": 272,
+      "lastUpdateReason": "position 1102m"
     },
     "FTK9746": {
       "position": {
@@ -413,13 +413,13 @@
     },
     "FTL1241": {
       "position": {
-        "lat": 45.537651,
-        "lon": -73.575767
+        "lat": 45.534811,
+        "lon": -73.573583
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 93,
-      "lastUpdateReason": "position 865m"
+      "lastEnergyLevel": 79,
+      "lastUpdateReason": "position 359m"
     },
     "FTL8705": {
       "position": {
@@ -473,23 +473,23 @@
     },
     "FTL1867": {
       "position": {
-        "lat": 45.532271,
-        "lon": -73.61835
+        "lat": 45.533951,
+        "lon": -73.615407
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 330,
-      "lastUpdateReason": "energie 110%"
+      "lastEnergyLevel": 188,
+      "lastUpdateReason": "position 296m"
     },
     "FTL1443": {
       "position": {
-        "lat": 45.542343,
-        "lon": -73.576281
+        "lat": 45.542847,
+        "lon": -73.575433
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 405,
-      "lastUpdateReason": "position 693m"
+      "lastEnergyLevel": 425,
+      "lastUpdateReason": "energie 20%"
     },
     "FTK8565": {
       "position": {
@@ -513,13 +513,13 @@
     },
     "FTL1198": {
       "position": {
-        "lat": 45.545655,
-        "lon": -73.592747
+        "lat": 45.504123,
+        "lon": -73.6229
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 71,
-      "lastUpdateReason": "position 2738m"
+      "lastEnergyLevel": 63,
+      "lastUpdateReason": "position 5181m"
     },
     "FTK7084": {
       "position": {
@@ -533,13 +533,13 @@
     },
     "FTK8574": {
       "position": {
-        "lat": 45.529271,
-        "lon": -73.581887
+        "lat": 45.541329,
+        "lon": -73.563392
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 440,
-      "lastUpdateReason": "position 171m"
+      "lastEnergyLevel": 412,
+      "lastUpdateReason": "position 1968m"
     },
     "FTK9808": {
       "position": {
@@ -583,48 +583,48 @@
     },
     "FTK9598": {
       "position": {
-        "lat": 45.54993,
-        "lon": -73.5896
+        "lat": 45.548985,
+        "lon": -73.575732
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 76,
-      "lastUpdateReason": "position 2601m"
+      "lastEnergyLevel": 60,
+      "lastUpdateReason": "position 1085m"
     },
     "FTL9897": {
       "position": {
-        "lat": 45.485341,
-        "lon": -73.572702
+        "lat": 45.488167,
+        "lon": -73.58045
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 163,
-      "lastUpdateReason": "position 6474m"
+      "lastEnergyLevel": 84,
+      "lastUpdateReason": "position 681m"
     },
     "FTK6993": {
       "position": {
-        "lat": 45.463097,
-        "lon": -73.59006
+        "lat": 45.462861,
+        "lon": -73.588902
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 251,
-      "lastUpdateReason": "position 2091m"
+      "lastEnergyLevel": 216,
+      "lastUpdateReason": "energie 35%"
     },
     "FTK8571": {
       "position": {
-        "lat": 45.484575,
-        "lon": -73.576011
+        "lat": 45.550605,
+        "lon": -73.593013
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 468,
-      "lastUpdateReason": "position 5116m"
+      "lastEnergyLevel": 444,
+      "lastUpdateReason": "position 7461m"
     },
     "FTK9836": {
       "position": {
-        "lat": 45.526826,
-        "lon": -73.622886
+        "lat": 45.526924,
+        "lon": -73.622745
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -633,43 +633,43 @@
     },
     "FTK6938": {
       "position": {
-        "lat": 45.455649,
-        "lon": -73.574321
+        "lat": 45.487642,
+        "lon": -73.622374
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 131,
-      "lastUpdateReason": "position 3223m"
+      "lastEnergyLevel": 93,
+      "lastUpdateReason": "position 5167m"
     },
     "FTK9134": {
       "position": {
-        "lat": 45.534468,
-        "lon": -73.608421
+        "lat": 45.521224,
+        "lon": -73.59795
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 35,
-      "lastUpdateReason": "position 1184m"
+      "lastEnergyLevel": 30,
+      "lastUpdateReason": "position 1683m"
     },
     "FTK9551": {
       "position": {
-        "lat": 45.494255,
-        "lon": -73.618444
+        "lat": 45.494616,
+        "lon": -73.617743
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 409,
-      "lastUpdateReason": "position 751m"
+      "lastEnergyLevel": 407,
+      "lastUpdateReason": "energie 2%"
     },
     "FTL1359": {
       "position": {
-        "lat": 45.531682,
-        "lon": -73.566829
+        "lat": 45.53263,
+        "lon": -73.562755
       },
-      "lastUpdate": "2026-12-23T10:53:16.772Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:19:32.473Z",
-      "lastEnergyLevel": 218,
-      "lastUpdateReason": "position 3533m"
+      "lastEnergyLevel": 406,
+      "lastUpdateReason": "position 334m"
     },
     "FTK9723": {
       "position": {
@@ -733,8 +733,8 @@
     },
     "FTL1390": {
       "position": {
-        "lat": 45.533164,
-        "lon": -73.624088
+        "lat": 45.533132,
+        "lon": -73.624062
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -753,13 +753,13 @@
     },
     "FTL1279": {
       "position": {
-        "lat": 45.525606,
-        "lon": -73.549503
+        "lat": 45.544782,
+        "lon": -73.586562
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 465,
-      "lastUpdateReason": "position 3347m"
+      "lastEnergyLevel": 430,
+      "lastUpdateReason": "position 3589m"
     },
     "FTL7616": {
       "position": {
@@ -793,23 +793,23 @@
     },
     "FTK9150": {
       "position": {
-        "lat": 45.496361,
-        "lon": -73.575827
+        "lat": 45.471048,
+        "lon": -73.632735
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 171,
-      "lastUpdateReason": "position 2696m"
+      "lastEnergyLevel": 161,
+      "lastUpdateReason": "position 5254m"
     },
     "FTK9640": {
       "position": {
-        "lat": 45.551091,
-        "lon": -73.578433
+        "lat": 45.534061,
+        "lon": -73.572018
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 252,
-      "lastUpdateReason": "position 3530m"
+      "lastEnergyLevel": 229,
+      "lastUpdateReason": "position 1958m"
     },
     "FTK9472": {
       "position": {
@@ -823,13 +823,13 @@
     },
     "FTL1508": {
       "position": {
-        "lat": 45.536942,
-        "lon": -73.561874
+        "lat": 45.540021,
+        "lon": -73.581405
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 30,
-      "lastUpdateReason": "position 344m"
+      "lastEnergyLevel": 115,
+      "lastUpdateReason": "position 1559m"
     },
     "FTL1839": {
       "position": {
@@ -853,23 +853,23 @@
     },
     "FTL1330": {
       "position": {
-        "lat": 45.54117,
-        "lon": -73.631958
+        "lat": 45.534556,
+        "lon": -73.590246
       },
-      "lastUpdate": "2026-12-26T01:48:10.835Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 206,
-      "lastUpdateReason": "position 3585m"
+      "lastEnergyLevel": 159,
+      "lastUpdateReason": "position 3331m"
     },
     "FTL1504": {
       "position": {
-        "lat": 45.55027,
-        "lon": -73.610513
+        "lat": 45.553993,
+        "lon": -73.608513
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 242,
-      "lastUpdateReason": "position 3127m"
+      "lastEnergyLevel": 305,
+      "lastUpdateReason": "position 442m"
     },
     "FTN1480": {
       "position": {
@@ -913,13 +913,13 @@
     },
     "FTK9470": {
       "position": {
-        "lat": 45.536661,
-        "lon": -73.554252
+        "lat": 45.53779,
+        "lon": -73.553476
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 215,
-      "lastUpdateReason": "position 237m"
+      "lastEnergyLevel": 190,
+      "lastUpdateReason": "position 139m"
     },
     "FTL1247": {
       "position": {
@@ -963,13 +963,13 @@
     },
     "FTK9135": {
       "position": {
-        "lat": 45.543134,
-        "lon": -73.541213
+        "lat": 45.548427,
+        "lon": -73.544272
       },
-      "lastUpdate": "2026-12-24T09:30:44.980Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 39,
-      "lastUpdateReason": "position 164m"
+      "lastEnergyLevel": 114,
+      "lastUpdateReason": "position 635m"
     },
     "FTL1211": {
       "position": {
@@ -1003,23 +1003,23 @@
     },
     "FTK9718": {
       "position": {
-        "lat": 45.556669,
-        "lon": -73.541493
+        "lat": 45.524005,
+        "lon": -73.575279
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 353,
-      "lastUpdateReason": "position 4461m"
+      "lastEnergyLevel": 305,
+      "lastUpdateReason": "position 4485m"
     },
     "FTL1431": {
       "position": {
-        "lat": 45.54669,
-        "lon": -73.582312
+        "lat": 45.543622,
+        "lon": -73.623282
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 156,
-      "lastUpdateReason": "position 1847m"
+      "lastEnergyLevel": 151,
+      "lastUpdateReason": "position 3209m"
     },
     "FTL1943": {
       "position": {
@@ -1043,13 +1043,13 @@
     },
     "FTL1970": {
       "position": {
-        "lat": 45.548966,
-        "lon": -73.555586
+        "lat": 45.551744,
+        "lon": -73.559321
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 141,
-      "lastUpdateReason": "position 3581m"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "position 424m"
     },
     "FTL1435": {
       "position": {
@@ -1073,23 +1073,23 @@
     },
     "FTK9649": {
       "position": {
-        "lat": 45.551469,
-        "lon": -73.535736
+        "lat": 45.538217,
+        "lon": -73.583788
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 206,
-      "lastUpdateReason": "position 4348m"
+      "lastEnergyLevel": 198,
+      "lastUpdateReason": "position 4022m"
     },
     "FTK9473": {
       "position": {
-        "lat": 45.458407,
-        "lon": -73.583828
+        "lat": 45.45847,
+        "lon": -73.583175
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 258,
-      "lastUpdateReason": "position 1254m"
+      "lastEnergyLevel": 109,
+      "lastUpdateReason": "energie 149%"
     },
     "FTL1990": {
       "position": {
@@ -1103,13 +1103,13 @@
     },
     "FTL1469": {
       "position": {
-        "lat": 45.501475,
-        "lon": -73.565705
+        "lat": 45.502502,
+        "lon": -73.566128
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 130,
-      "lastUpdateReason": "position 6114m"
+      "lastUpdateReason": "position 119m"
     },
     "FTL1231": {
       "position": {
@@ -1143,13 +1143,13 @@
     },
     "FTL1417": {
       "position": {
-        "lat": 45.488182,
-        "lon": -73.565644
+        "lat": 45.52512,
+        "lon": -73.546894
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 163,
-      "lastUpdateReason": "position 340m"
+      "lastEnergyLevel": 115,
+      "lastUpdateReason": "position 4359m"
     },
     "FTL8695": {
       "position": {
@@ -1163,23 +1163,23 @@
     },
     "FTK9606": {
       "position": {
-        "lat": 45.528404,
-        "lon": -73.640681
+        "lat": 45.526094,
+        "lon": -73.630238
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 133,
-      "lastUpdateReason": "position 3229m"
+      "lastEnergyLevel": 338,
+      "lastUpdateReason": "position 853m"
     },
     "FTL9891": {
       "position": {
-        "lat": 45.524195,
-        "lon": -73.597214
+        "lat": 45.54196,
+        "lon": -73.639118
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 121,
-      "lastUpdateReason": "position 2292m"
+      "lastEnergyLevel": 114,
+      "lastUpdateReason": "position 3815m"
     },
     "FTL9878": {
       "position": {
@@ -1203,33 +1203,33 @@
     },
     "FTK6804": {
       "position": {
-        "lat": 45.535349,
-        "lon": -73.622871
+        "lat": 45.530628,
+        "lon": -73.607437
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 223,
-      "lastUpdateReason": "position 3423m"
+      "lastEnergyLevel": 217,
+      "lastUpdateReason": "position 1312m"
     },
     "FTL1952": {
       "position": {
-        "lat": 45.544318,
-        "lon": -73.582926
+        "lat": 45.563766,
+        "lon": -73.580657
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 65,
-      "lastUpdateReason": "position 2320m"
+      "lastEnergyLevel": 70,
+      "lastUpdateReason": "position 2170m"
     },
     "FTL1984": {
       "position": {
-        "lat": 45.496209,
-        "lon": -73.560292
+        "lat": 45.4792,
+        "lon": -73.586825
       },
-      "lastUpdate": "2026-12-25T09:11:49.912Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 268,
-      "lastUpdateReason": "position 6500m"
+      "lastEnergyLevel": 341,
+      "lastUpdateReason": "position 2803m"
     },
     "FTL1194": {
       "position": {
@@ -1243,8 +1243,8 @@
     },
     "FTK9814": {
       "position": {
-        "lat": 45.478449,
-        "lon": -73.614272
+        "lat": 45.478472,
+        "lon": -73.614341
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
@@ -1253,33 +1253,33 @@
     },
     "FTL1002": {
       "position": {
-        "lat": 45.560563,
-        "lon": -73.542088
+        "lat": 45.560815,
+        "lon": -73.545766
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 258,
-      "lastUpdateReason": "energie 3%"
+      "lastEnergyLevel": 165,
+      "lastUpdateReason": "position 288m"
     },
     "FTK6904": {
       "position": {
-        "lat": 45.524889,
-        "lon": -73.606062
+        "lat": 45.526211,
+        "lon": -73.609101
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 322,
-      "lastUpdateReason": "position 2211m"
+      "lastEnergyLevel": 251,
+      "lastUpdateReason": "position 279m"
     },
     "FTK7040": {
       "position": {
-        "lat": 45.512996,
-        "lon": -73.559274
+        "lat": 45.52377,
+        "lon": -73.584217
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 286,
-      "lastUpdateReason": "position 1454m"
+      "lastEnergyLevel": 276,
+      "lastUpdateReason": "position 2283m"
     },
     "FTL1515": {
       "position": {
@@ -1293,43 +1293,43 @@
     },
     "FTL1960": {
       "position": {
-        "lat": 45.525875,
-        "lon": -73.585521
+        "lat": 45.526661,
+        "lon": -73.585694
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 425,
-      "lastUpdateReason": "position 665m"
+      "lastEnergyLevel": 352,
+      "lastUpdateReason": "energie 73%"
     },
     "FTL1502": {
       "position": {
-        "lat": 45.528742,
-        "lon": -73.593362
+        "lat": 45.524228,
+        "lon": -73.585542
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 95,
-      "lastUpdateReason": "energie 18%"
+      "lastEnergyLevel": 91,
+      "lastUpdateReason": "position 789m"
     },
     "FTL1420": {
       "position": {
-        "lat": 45.549819,
-        "lon": -73.618186
+        "lat": 45.548577,
+        "lon": -73.612249
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 313,
-      "lastUpdateReason": "energie 17%"
+      "lastEnergyLevel": 273,
+      "lastUpdateReason": "position 482m"
     },
     "FTN1008": {
       "position": {
-        "lat": 45.541681,
-        "lon": -73.621247
+        "lat": 45.482877,
+        "lon": -73.57807
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 210,
-      "lastUpdateReason": "position 4140m"
+      "lastEnergyLevel": 157,
+      "lastUpdateReason": "position 7353m"
     },
     "FTK9111": {
       "position": {
@@ -1373,23 +1373,23 @@
     },
     "FTK9633": {
       "position": {
-        "lat": 45.549825,
-        "lon": -73.595742
+        "lat": 45.547067,
+        "lon": -73.578297
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 110,
-      "lastUpdateReason": "energie 42%"
+      "lastEnergyLevel": 81,
+      "lastUpdateReason": "position 1393m"
     },
     "FTL2104": {
       "position": {
-        "lat": 45.545745,
-        "lon": -73.580074
+        "lat": 45.553613,
+        "lon": -73.579478
       },
-      "lastUpdate": "2026-12-22T18:22:39.900Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 311,
-      "lastUpdateReason": "position 2469m"
+      "lastEnergyLevel": 145,
+      "lastUpdateReason": "position 876m"
     },
     "FTK7047": {
       "position": {
@@ -1403,13 +1403,13 @@
     },
     "FTK9734": {
       "position": {
-        "lat": 45.496805,
-        "lon": -73.561747
+        "lat": 45.523964,
+        "lon": -73.61386
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 173,
-      "lastUpdateReason": "position 4306m"
+      "lastEnergyLevel": 124,
+      "lastUpdateReason": "position 5061m"
     },
     "FTL1252": {
       "position": {
@@ -1423,13 +1423,13 @@
     },
     "FTL1236": {
       "position": {
-        "lat": 45.515673,
-        "lon": -73.619002
+        "lat": 45.529893,
+        "lon": -73.560568
       },
-      "lastUpdate": "2026-12-22T04:17:11.422Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 57,
-      "lastUpdateReason": "position 703m"
+      "lastEnergyLevel": 377,
+      "lastUpdateReason": "position 4819m"
     },
     "FTL9881": {
       "position": {
@@ -1443,13 +1443,13 @@
     },
     "FTL1207": {
       "position": {
-        "lat": 45.4696,
-        "lon": -73.581064
+        "lat": 45.543203,
+        "lon": -73.593248
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 145,
-      "lastUpdateReason": "position 7618m"
+      "lastEnergyLevel": 125,
+      "lastUpdateReason": "position 8239m"
     },
     "FTK9646": {
       "position": {
@@ -1483,8 +1483,8 @@
     },
     "FTK6878": {
       "position": {
-        "lat": 45.525375,
-        "lon": -73.547236
+        "lat": 45.525387,
+        "lon": -73.547237
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1493,13 +1493,13 @@
     },
     "FTK7079": {
       "position": {
-        "lat": 45.522292,
-        "lon": -73.567617
+        "lat": 45.52097,
+        "lon": -73.573065
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 304,
-      "lastUpdateReason": "position 4569m"
+      "lastEnergyLevel": 259,
+      "lastUpdateReason": "position 449m"
     },
     "FTL1541": {
       "position": {
@@ -1513,18 +1513,18 @@
     },
     "FTL1946": {
       "position": {
-        "lat": 45.542021,
-        "lon": -73.608685
+        "lat": 45.543517,
+        "lon": -73.611828
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 217,
-      "lastUpdateReason": "position 186m"
+      "lastEnergyLevel": 187,
+      "lastUpdateReason": "position 296m"
     },
     "FTK9682": {
       "position": {
-        "lat": 45.529819,
-        "lon": -73.564188
+        "lat": 45.529744,
+        "lon": -73.564278
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1533,8 +1533,8 @@
     },
     "FTL1516": {
       "position": {
-        "lat": 45.523489,
-        "lon": -73.550912
+        "lat": 45.523582,
+        "lon": -73.551123
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
@@ -1543,28 +1543,28 @@
     },
     "FTL1512": {
       "position": {
-        "lat": 45.51141,
-        "lon": -73.575538
+        "lat": 45.522273,
+        "lon": -73.563697
       },
-      "lastUpdate": "2026-12-21T17:16:19.728Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 316,
-      "lastUpdateReason": "position 2550m"
+      "lastEnergyLevel": 146,
+      "lastUpdateReason": "position 1520m"
     },
     "FTL1253": {
       "position": {
-        "lat": 45.550642,
-        "lon": -73.538743
+        "lat": 45.556841,
+        "lon": -73.544079
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 422,
-      "lastUpdateReason": "position 3281m"
+      "lastEnergyLevel": 354,
+      "lastUpdateReason": "position 805m"
     },
     "FTL1521": {
       "position": {
-        "lat": 45.461994,
-        "lon": -73.575784
+        "lat": 45.462,
+        "lon": -73.575617
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1573,13 +1573,13 @@
     },
     "FTK6949": {
       "position": {
-        "lat": 45.545928,
-        "lon": -73.622264
+        "lat": 45.543636,
+        "lon": -73.564808
       },
-      "lastUpdate": "2026-12-25T09:11:49.912Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 101,
-      "lastUpdateReason": "position 236m"
+      "lastEnergyLevel": 450,
+      "lastUpdateReason": "position 4482m"
     },
     "FTL8752": {
       "position": {
@@ -1593,13 +1593,13 @@
     },
     "FTK9410": {
       "position": {
-        "lat": 45.544228,
-        "lon": -73.605342
+        "lat": 45.542643,
+        "lon": -73.626947
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 245,
-      "lastUpdateReason": "position 520m"
+      "lastEnergyLevel": 202,
+      "lastUpdateReason": "position 1692m"
     },
     "FTK9625": {
       "position": {
@@ -1613,23 +1613,23 @@
     },
     "FTL1383": {
       "position": {
-        "lat": 45.534965,
-        "lon": -73.566362
+        "lat": 45.525653,
+        "lon": -73.583426
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 2130m"
+      "lastUpdateReason": "position 1685m"
     },
     "FTK6951": {
       "position": {
-        "lat": 45.475711,
-        "lon": -73.583902
+        "lat": 45.460746,
+        "lon": -73.591009
       },
-      "lastUpdate": "2026-12-27T15:40:42.504Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 200,
-      "lastUpdateReason": "position 3533m"
+      "lastEnergyLevel": 208,
+      "lastUpdateReason": "position 1754m"
     },
     "FTK9818": {
       "position": {
@@ -1653,8 +1653,8 @@
     },
     "FTK9696": {
       "position": {
-        "lat": 45.525976,
-        "lon": -73.604843
+        "lat": 45.526071,
+        "lon": -73.604805
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1663,13 +1663,13 @@
     },
     "FTK9153": {
       "position": {
-        "lat": 45.518676,
-        "lon": -73.589291
+        "lat": 45.507089,
+        "lon": -73.561525
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 261,
-      "lastUpdateReason": "energie 4%"
+      "lastEnergyLevel": 195,
+      "lastUpdateReason": "position 2518m"
     },
     "FTK8567": {
       "position": {
@@ -1693,13 +1693,13 @@
     },
     "FTK9712": {
       "position": {
-        "lat": 45.529591,
-        "lon": -73.571662
+        "lat": 45.535276,
+        "lon": -73.605291
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 186,
-      "lastUpdateReason": "position 376m"
+      "lastEnergyLevel": 165,
+      "lastUpdateReason": "position 2695m"
     },
     "FTK9444": {
       "position": {
@@ -1713,8 +1713,8 @@
     },
     "FTL1808": {
       "position": {
-        "lat": 45.481233,
-        "lon": -73.554106
+        "lat": 45.48127,
+        "lon": -73.554007
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1723,13 +1723,13 @@
     },
     "FTK9833": {
       "position": {
-        "lat": 45.54718,
-        "lon": -73.626884
+        "lat": 45.495926,
+        "lon": -73.644309
       },
-      "lastUpdate": "2026-12-20T14:45:16.533Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 214,
-      "lastUpdateReason": "position 7267m"
+      "lastEnergyLevel": 259,
+      "lastUpdateReason": "position 5859m"
     },
     "FTK9796": {
       "position": {
@@ -1773,13 +1773,13 @@
     },
     "FTN1013": {
       "position": {
-        "lat": 45.471471,
-        "lon": -73.592405
+        "lat": 45.468996,
+        "lon": -73.606111
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 151,
-      "lastUpdateReason": "position 163m"
+      "lastEnergyLevel": 123,
+      "lastUpdateReason": "position 1104m"
     },
     "FTL1358": {
       "position": {
@@ -1803,13 +1803,13 @@
     },
     "FTK9779": {
       "position": {
-        "lat": 45.532948,
-        "lon": -73.560595
+        "lat": 45.552519,
+        "lon": -73.590843
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 450,
-      "lastUpdateReason": "position 1304m"
+      "lastEnergyLevel": 431,
+      "lastUpdateReason": "position 3207m"
     },
     "FTL1378": {
       "position": {
@@ -1823,13 +1823,13 @@
     },
     "FTK8575": {
       "position": {
-        "lat": 45.537336,
-        "lon": -73.558761
+        "lat": 45.538851,
+        "lon": -73.560939
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 164,
-      "lastUpdateReason": "position 8887m"
+      "lastEnergyLevel": 139,
+      "lastUpdateReason": "position 239m"
     },
     "FTK9787": {
       "position": {
@@ -1843,13 +1843,13 @@
     },
     "FTK8569": {
       "position": {
-        "lat": 45.535614,
-        "lon": -73.592331
+        "lat": 45.525317,
+        "lon": -73.601649
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 151,
-      "lastUpdateReason": "position 3393m"
+      "lastEnergyLevel": 143,
+      "lastUpdateReason": "position 1356m"
     },
     "FTK9781": {
       "position": {
@@ -1863,23 +1863,23 @@
     },
     "FTL2028": {
       "position": {
-        "lat": 45.559777,
-        "lon": -73.54502
+        "lat": 45.519058,
+        "lon": -73.552877
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 254,
-      "lastUpdateReason": "position 127m"
+      "lastEnergyLevel": 163,
+      "lastUpdateReason": "position 4569m"
     },
     "FTK9820": {
       "position": {
-        "lat": 45.52365,
-        "lon": -73.552621
+        "lat": 45.554302,
+        "lon": -73.582261
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 159,
-      "lastUpdateReason": "position 4214m"
+      "lastEnergyLevel": 151,
+      "lastUpdateReason": "position 4117m"
     },
     "FTL1385": {
       "position": {
@@ -1943,8 +1943,8 @@
     },
     "FTK9124": {
       "position": {
-        "lat": 45.529395,
-        "lon": -73.588644
+        "lat": 45.529447,
+        "lon": -73.588581
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -1973,13 +1973,13 @@
     },
     "FTK8547": {
       "position": {
-        "lat": 45.51422,
-        "lon": -73.569555
+        "lat": 45.536545,
+        "lon": -73.606268
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 283,
-      "lastUpdateReason": "position 2434m"
+      "lastEnergyLevel": 251,
+      "lastUpdateReason": "position 3787m"
     },
     "FTK9825": {
       "position": {
@@ -2003,8 +2003,8 @@
     },
     "FTK9423": {
       "position": {
-        "lat": 45.526605,
-        "lon": -73.550046
+        "lat": 45.526668,
+        "lon": -73.549997
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2013,28 +2013,28 @@
     },
     "FTK7061": {
       "position": {
-        "lat": 45.468154,
-        "lon": -73.611662
+        "lat": 45.468074,
+        "lon": -73.616641
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 108,
-      "lastUpdateReason": "position 10036m"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "position 388m"
     },
     "FTK9455": {
       "position": {
-        "lat": 45.541175,
-        "lon": -73.58893
+        "lat": 45.539801,
+        "lon": -73.590615
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 189m"
+      "lastUpdateReason": "position 201m"
     },
     "FTL1820": {
       "position": {
-        "lat": 45.479258,
-        "lon": -73.553846
+        "lat": 45.479245,
+        "lon": -73.55384
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2093,33 +2093,33 @@
     },
     "FTL1522": {
       "position": {
-        "lat": 45.543751,
-        "lon": -73.633305
+        "lat": 45.535791,
+        "lon": -73.591729
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 304,
-      "lastUpdateReason": "position 5972m"
+      "lastEnergyLevel": 288,
+      "lastUpdateReason": "position 3357m"
     },
     "FTK9113": {
       "position": {
-        "lat": 45.532548,
-        "lon": -73.551555
+        "lat": 45.532254,
+        "lon": -73.549063
       },
-      "lastUpdate": "2026-12-26T01:48:10.835Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 363,
-      "lastUpdateReason": "position 235m"
+      "lastEnergyLevel": 59,
+      "lastUpdateReason": "position 197m"
     },
     "FTN1470": {
       "position": {
-        "lat": 45.511446,
-        "lon": -73.627471
+        "lat": 45.532722,
+        "lon": -73.610346
       },
-      "lastUpdate": "2026-12-23T10:53:16.772Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 3851m"
+      "lastEnergyLevel": 185,
+      "lastUpdateReason": "position 2716m"
     },
     "FTK6859": {
       "position": {
@@ -2133,23 +2133,23 @@
     },
     "FTL9880": {
       "position": {
-        "lat": 45.509091,
-        "lon": -73.624626
+        "lat": 45.511807,
+        "lon": -73.623786
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 141,
-      "lastUpdateReason": "position 6504m"
+      "lastEnergyLevel": 117,
+      "lastUpdateReason": "position 309m"
     },
     "FTL9889": {
       "position": {
-        "lat": 45.566802,
-        "lon": -73.579178
+        "lat": 45.460191,
+        "lon": -73.591301
       },
-      "lastUpdate": "2026-12-25T16:41:12.087Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 288,
-      "lastUpdateReason": "position 358m"
+      "lastEnergyLevel": 42,
+      "lastUpdateReason": "position 11892m"
     },
     "FTK8556": {
       "position": {
@@ -2163,33 +2163,33 @@
     },
     "FTL1337": {
       "position": {
-        "lat": 45.554305,
-        "lon": -73.607913
+        "lat": 45.469393,
+        "lon": -73.565256
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 86,
-      "lastUpdateReason": "position 355m"
+      "lastEnergyLevel": 68,
+      "lastUpdateReason": "position 10010m"
     },
     "FTL5075": {
       "position": {
-        "lat": 45.494348,
-        "lon": -73.650757
+        "lat": 45.494331,
+        "lon": -73.650797
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 367,
-      "lastUpdateReason": "position 5307m"
+      "lastEnergyLevel": 309,
+      "lastUpdateReason": "energie 58%"
     },
     "FTL1265": {
       "position": {
-        "lat": 45.520975,
-        "lon": -73.556959
+        "lat": 45.537138,
+        "lon": -73.579147
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 82,
-      "lastUpdateReason": "position 307m"
+      "lastEnergyLevel": 65,
+      "lastUpdateReason": "position 2493m"
     },
     "FTL1333": {
       "position": {
@@ -2203,8 +2203,8 @@
     },
     "FTK9678": {
       "position": {
-        "lat": 45.53162,
-        "lon": -73.54912
+        "lat": 45.531575,
+        "lon": -73.549166
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2253,13 +2253,13 @@
     },
     "FTL1280": {
       "position": {
-        "lat": 45.538553,
-        "lon": -73.62262
+        "lat": 45.538542,
+        "lon": -73.622793
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 119,
-      "lastUpdateReason": "position 177m"
+      "lastEnergyLevel": 113,
+      "lastUpdateReason": "energie 6%"
     },
     "FTL2045": {
       "position": {
@@ -2284,7 +2284,7 @@
     "FTN1018": {
       "position": {
         "lat": 45.549895,
-        "lon": -73.566041
+        "lon": -73.566033
       },
       "lastUpdate": "2026-12-28T00:01:02.959Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2293,13 +2293,13 @@
     },
     "FTL8713": {
       "position": {
-        "lat": 45.545452,
-        "lon": -73.568179
+        "lat": 45.538897,
+        "lon": -73.573754
       },
-      "lastUpdate": "2026-12-24T02:47:00.309Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 221,
-      "lastUpdateReason": "position 2497m"
+      "lastEnergyLevel": 111,
+      "lastUpdateReason": "position 848m"
     },
     "FTL1798": {
       "position": {
@@ -2313,13 +2313,13 @@
     },
     "FTL1239": {
       "position": {
-        "lat": 45.522398,
-        "lon": -73.617201
+        "lat": 45.553999,
+        "lon": -73.61019
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 183,
-      "lastUpdateReason": "energie 59%"
+      "lastEnergyLevel": 174,
+      "lastUpdateReason": "position 3556m"
     },
     "FTK9141": {
       "position": {
@@ -2373,13 +2373,13 @@
     },
     "FTL5074": {
       "position": {
-        "lat": 45.466382,
-        "lon": -73.630055
+        "lat": 45.466462,
+        "lon": -73.628472
       },
-      "lastUpdate": "2026-12-24T02:47:00.309Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 167,
-      "lastUpdateReason": "position 413m"
+      "lastEnergyLevel": 395,
+      "lastUpdateReason": "position 124m"
     },
     "FTL1269": {
       "position": {
@@ -2403,13 +2403,13 @@
     },
     "FTK6885": {
       "position": {
-        "lat": 45.545498,
-        "lon": -73.586256
+        "lat": 45.532611,
+        "lon": -73.57627
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 385,
-      "lastUpdateReason": "position 2087m"
+      "lastEnergyLevel": 374,
+      "lastUpdateReason": "position 1630m"
     },
     "FTK7075": {
       "position": {
@@ -2422,53 +2422,53 @@
     },
     "FTK6868": {
       "position": {
-        "lat": 45.549752,
-        "lon": -73.595784
+        "lat": 45.55085,
+        "lon": -73.593545
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 156,
-      "lastUpdateReason": "position 957m"
+      "lastEnergyLevel": 293,
+      "lastUpdateReason": "position 213m"
     },
     "FTK9716": {
       "position": {
-        "lat": 45.533951,
-        "lon": -73.608473
+        "lat": 45.52254,
+        "lon": -73.550729
       },
-      "lastUpdate": "2026-12-24T09:30:44.980Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 376,
-      "lastUpdateReason": "position 3264m"
+      "lastEnergyLevel": 450,
+      "lastUpdateReason": "position 4674m"
     },
     "FTL1827": {
       "position": {
-        "lat": 45.521371,
-        "lon": -73.599974
+        "lat": 45.519299,
+        "lon": -73.614879
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 245,
-      "lastUpdateReason": "position 1034m"
+      "lastEnergyLevel": 241,
+      "lastUpdateReason": "position 1184m"
     },
     "FTK9777": {
       "position": {
-        "lat": 45.527708,
-        "lon": -73.578528
+        "lat": 45.473087,
+        "lon": -73.56877
       },
-      "lastUpdate": "2026-12-25T21:40:16.392Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 175,
-      "lastUpdateReason": "position 2995m"
+      "lastEnergyLevel": 163,
+      "lastUpdateReason": "position 6121m"
     },
     "FTL9102": {
       "position": {
-        "lat": 45.557392,
-        "lon": -73.588664
+        "lat": 45.524217,
+        "lon": -73.580178
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 136,
-      "lastUpdateReason": "position 3802m"
+      "lastEnergyLevel": 93,
+      "lastUpdateReason": "position 3748m"
     },
     "FTK8563": {
       "position": {
@@ -2511,28 +2511,28 @@
     },
     "FTL1214": {
       "position": {
-        "lat": 45.508912,
-        "lon": -73.576339
+        "lat": 45.51404,
+        "lon": -73.570122
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 57,
-      "lastUpdateReason": "position 1109m"
+      "lastEnergyLevel": 155,
+      "lastUpdateReason": "position 748m"
     },
     "FTK9728": {
       "position": {
-        "lat": 45.532931,
-        "lon": -73.624284
+        "lat": 45.525235,
+        "lon": -73.587646
       },
-      "lastUpdate": "2026-12-27T15:40:42.504Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 156,
-      "lastUpdateReason": "position 3016m"
+      "lastEnergyLevel": 145,
+      "lastUpdateReason": "position 2980m"
     },
     "FTK9839": {
       "position": {
-        "lat": 45.525873,
-        "lon": -73.584117
+        "lat": 45.525839,
+        "lon": -73.584157
       },
       "lastUpdate": "2026-12-28T06:10:36.828Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2581,23 +2581,23 @@
     },
     "FTK9148": {
       "position": {
-        "lat": 45.519457,
-        "lon": -73.560001
+        "lat": 45.53874,
+        "lon": -73.565311
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 407,
-      "lastUpdateReason": "position 1603m"
+      "lastEnergyLevel": 143,
+      "lastUpdateReason": "position 2184m"
     },
     "FTK9650": {
       "position": {
-        "lat": 45.549659,
-        "lon": -73.60896
+        "lat": 45.527044,
+        "lon": -73.582707
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 65,
-      "lastUpdateReason": "position 953m"
+      "lastEnergyLevel": 41,
+      "lastUpdateReason": "position 3241m"
     },
     "FTL1464": {
       "position": {
@@ -2641,13 +2641,13 @@
     },
     "FTL9065": {
       "position": {
-        "lat": 45.550994,
-        "lon": -73.599839
+        "lat": 45.550345,
+        "lon": -73.602008
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 313,
-      "lastUpdateReason": "position 2521m"
+      "lastEnergyLevel": 273,
+      "lastUpdateReason": "position 184m"
     },
     "FTL9885": {
       "position": {
@@ -2670,23 +2670,23 @@
     },
     "FTK9662": {
       "position": {
-        "lat": 45.520559,
-        "lon": -73.59098
+        "lat": 45.548494,
+        "lon": -73.586378
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 80,
-      "lastUpdateReason": "position 1249m"
+      "lastEnergyLevel": 73,
+      "lastUpdateReason": "position 3127m"
     },
     "FTL1514": {
       "position": {
-        "lat": 45.530823,
-        "lon": -73.606192
+        "lat": 45.527631,
+        "lon": -73.635581
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 36,
-      "lastUpdateReason": "position 1895m"
+      "lastEnergyLevel": 113,
+      "lastUpdateReason": "position 2317m"
     },
     "FTL8733": {
       "position": {
@@ -2720,13 +2720,13 @@
     },
     "FTL1528": {
       "position": {
-        "lat": 45.558023,
-        "lon": -73.590657
+        "lat": 45.529774,
+        "lon": -73.594961
       },
-      "lastUpdate": "2026-12-24T02:47:00.309Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 301,
-      "lastUpdateReason": "position 6467m"
+      "lastEnergyLevel": 183,
+      "lastUpdateReason": "position 3159m"
     },
     "FTK9137": {
       "position": {
@@ -2740,33 +2740,33 @@
     },
     "FTL5068": {
       "position": {
-        "lat": 45.551661,
-        "lon": -73.577974
+        "lat": 45.469025,
+        "lon": -73.641004
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 178,
-      "lastUpdateReason": "position 387m"
+      "lastEnergyLevel": 155,
+      "lastUpdateReason": "position 10419m"
     },
     "FTK9800": {
       "position": {
-        "lat": 45.52885,
-        "lon": -73.591078
+        "lat": 45.527532,
+        "lon": -73.59288
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 335,
-      "lastUpdateReason": "energie 244%"
+      "lastEnergyLevel": 283,
+      "lastUpdateReason": "position 203m"
     },
     "FTK6852": {
       "position": {
-        "lat": 45.456747,
-        "lon": -73.569238
+        "lat": 45.476647,
+        "lon": -73.563761
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 180,
-      "lastUpdateReason": "position 347m"
+      "lastEnergyLevel": 441,
+      "lastUpdateReason": "position 2254m"
     },
     "FTL8689": {
       "position": {
@@ -2790,33 +2790,33 @@
     },
     "FTL1381": {
       "position": {
-        "lat": 45.481069,
-        "lon": -73.586303
+        "lat": 45.470232,
+        "lon": -73.593596
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 487,
-      "lastUpdateReason": "energie 426%"
+      "lastUpdateReason": "position 1332m"
     },
     "FTK7080": {
       "position": {
-        "lat": 45.56891,
-        "lon": -73.567376
+        "lat": 45.522569,
+        "lon": -73.570303
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 33,
-      "lastUpdateReason": "energie 117%"
+      "lastEnergyLevel": 23,
+      "lastUpdateReason": "position 5158m"
     },
     "FTN1010": {
       "position": {
-        "lat": 45.511535,
-        "lon": -73.552043
+        "lat": 45.550391,
+        "lon": -73.562558
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 189,
-      "lastUpdateReason": "position 3454m"
+      "lastEnergyLevel": 172,
+      "lastUpdateReason": "position 4398m"
     },
     "FTL2027": {
       "position": {
@@ -2830,13 +2830,13 @@
     },
     "FTL1526": {
       "position": {
-        "lat": 45.478612,
-        "lon": -73.577229
+        "lat": 45.507747,
+        "lon": -73.62005
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 290,
-      "lastUpdateReason": "position 3227m"
+      "lastEnergyLevel": 280,
+      "lastUpdateReason": "position 4651m"
     },
     "FTK7054": {
       "position": {
@@ -2860,13 +2860,13 @@
     },
     "FTL1444": {
       "position": {
-        "lat": 45.509864,
-        "lon": -73.554438
+        "lat": 45.510456,
+        "lon": -73.552278
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 66,
-      "lastUpdateReason": "position 6705m"
+      "lastEnergyLevel": 55,
+      "lastUpdateReason": "position 181m"
     },
     "FTL1258": {
       "position": {
@@ -2890,8 +2890,8 @@
     },
     "FTK9752": {
       "position": {
-        "lat": 45.525904,
-        "lon": -73.590699
+        "lat": 45.52612,
+        "lon": -73.59068
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -2929,13 +2929,13 @@
     },
     "FTL1210": {
       "position": {
-        "lat": 45.526539,
-        "lon": -73.579099
+        "lat": 45.528078,
+        "lon": -73.57708
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 187,
-      "lastUpdateReason": "position 283m"
+      "lastEnergyLevel": 130,
+      "lastUpdateReason": "position 232m"
     },
     "FTL1264": {
       "position": {
@@ -2949,13 +2949,13 @@
     },
     "FTK9119": {
       "position": {
-        "lat": 45.505354,
-        "lon": -73.554414
+        "lat": 45.506665,
+        "lon": -73.554188
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 354,
-      "lastUpdateReason": "position 2912m"
+      "lastEnergyLevel": 319,
+      "lastUpdateReason": "position 147m"
     },
     "FTK6879": {
       "position": {
@@ -2969,13 +2969,13 @@
     },
     "FTL1186": {
       "position": {
-        "lat": 45.542676,
-        "lon": -73.573776
+        "lat": 45.518404,
+        "lon": -73.618847
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 306,
-      "lastUpdateReason": "position 1474m"
+      "lastEnergyLevel": 282,
+      "lastUpdateReason": "position 4428m"
     },
     "FTL1183": {
       "position": {
@@ -2999,13 +2999,13 @@
     },
     "FTL1349": {
       "position": {
-        "lat": 45.542557,
-        "lon": -73.544099
+        "lat": 45.546369,
+        "lon": -73.54672
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 265,
-      "lastUpdateReason": "position 1641m"
+      "lastEnergyLevel": 255,
+      "lastUpdateReason": "position 470m"
     },
     "FTK9757": {
       "position": {
@@ -3049,13 +3049,13 @@
     },
     "FTK9729": {
       "position": {
-        "lat": 45.551843,
-        "lon": -73.59145
+        "lat": 45.485166,
+        "lon": -73.581228
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 353,
-      "lastUpdateReason": "position 591m"
+      "lastEnergyLevel": 330,
+      "lastUpdateReason": "position 7457m"
     },
     "FTK9143": {
       "position": {
@@ -3079,43 +3079,43 @@
     },
     "FTL8687": {
       "position": {
-        "lat": 45.469056,
-        "lon": -73.641002
+        "lat": 45.466509,
+        "lon": -73.614843
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 87,
-      "lastUpdateReason": "position 6974m"
+      "lastEnergyLevel": 423,
+      "lastUpdateReason": "position 2060m"
     },
     "FTK7028": {
       "position": {
-        "lat": 45.560599,
-        "lon": -73.576267
+        "lat": 45.531305,
+        "lon": -73.572987
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 306,
-      "lastUpdateReason": "position 875m"
+      "lastEnergyLevel": 293,
+      "lastUpdateReason": "position 3267m"
     },
     "FTL1847": {
       "position": {
-        "lat": 45.54388,
-        "lon": -73.56146
+        "lat": 45.542919,
+        "lon": -73.627797
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 75,
-      "lastUpdateReason": "position 167m"
+      "lastEnergyLevel": 49,
+      "lastUpdateReason": "position 5167m"
     },
     "FTK9670": {
       "position": {
-        "lat": 45.455384,
-        "lon": -73.566365
+        "lat": 45.531577,
+        "lon": -73.569238
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 33,
-      "lastUpdateReason": "position 8077m"
+      "lastEnergyLevel": 166,
+      "lastUpdateReason": "position 8475m"
     },
     "FTK9769": {
       "position": {
@@ -3158,13 +3158,13 @@
     },
     "FTK9107": {
       "position": {
-        "lat": 45.551755,
-        "lon": -73.619543
+        "lat": 45.535162,
+        "lon": -73.557583
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 251,
-      "lastUpdateReason": "position 171m"
+      "lastEnergyLevel": 207,
+      "lastUpdateReason": "position 5166m"
     },
     "FTL1275": {
       "position": {
@@ -3178,13 +3178,13 @@
     },
     "FTK9742": {
       "position": {
-        "lat": 45.521448,
-        "lon": -73.572177
+        "lat": 45.528953,
+        "lon": -73.562587
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 300,
-      "lastUpdateReason": "position 2123m"
+      "lastEnergyLevel": 291,
+      "lastUpdateReason": "position 1120m"
     },
     "FTL1835": {
       "position": {
@@ -3208,13 +3208,13 @@
     },
     "FTL9051": {
       "position": {
-        "lat": 45.538918,
-        "lon": -73.555057
+        "lat": 45.554764,
+        "lon": -73.569203
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 484,
-      "lastUpdateReason": "position 1984m"
+      "lastEnergyLevel": 477,
+      "lastUpdateReason": "position 2078m"
     },
     "FTL2016": {
       "position": {
@@ -3238,23 +3238,23 @@
     },
     "FTL7609": {
       "position": {
-        "lat": 45.556042,
-        "lon": -73.536202
+        "lat": 45.554038,
+        "lon": -73.537958
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 386,
-      "lastUpdateReason": "position 1665m"
+      "lastEnergyLevel": 362,
+      "lastUpdateReason": "position 261m"
     },
     "FTL1356": {
       "position": {
-        "lat": 45.543541,
-        "lon": -73.549831
+        "lat": 45.542936,
+        "lon": -73.550219
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 85,
-      "lastUpdateReason": "position 6819m"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "energie 402%"
     },
     "FTL1503": {
       "position": {
@@ -3298,13 +3298,13 @@
     },
     "FTL1851": {
       "position": {
-        "lat": 45.528565,
-        "lon": -73.612231
+        "lat": 45.520441,
+        "lon": -73.57348
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 295,
-      "lastUpdateReason": "position 3634m"
+      "lastEnergyLevel": 283,
+      "lastUpdateReason": "position 3151m"
     },
     "FTK6939": {
       "position": {
@@ -3318,23 +3318,23 @@
     },
     "FTK9794": {
       "position": {
-        "lat": 45.501179,
-        "lon": -73.568624
+        "lat": 45.549892,
+        "lon": -73.544788
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 48,
-      "lastUpdateReason": "position 232m"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "position 5726m"
     },
     "FTL9899": {
       "position": {
-        "lat": 45.552358,
-        "lon": -73.559874
+        "lat": 45.530061,
+        "lon": -73.574789
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 445,
-      "lastUpdateReason": "energie 2%"
+      "lastEnergyLevel": 436,
+      "lastUpdateReason": "position 2738m"
     },
     "FTL1203": {
       "position": {
@@ -3378,13 +3378,13 @@
     },
     "FTK6890": {
       "position": {
-        "lat": 45.498249,
-        "lon": -73.632893
+        "lat": 45.558002,
+        "lon": -73.572001
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 306,
-      "lastUpdateReason": "position 8167m"
+      "lastEnergyLevel": 291,
+      "lastUpdateReason": "position 8164m"
     },
     "FTL1825": {
       "position": {
@@ -3398,33 +3398,33 @@
     },
     "FTL2059": {
       "position": {
-        "lat": 45.549693,
-        "lon": -73.580139
+        "lat": 45.550874,
+        "lon": -73.581878
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 339,
-      "lastUpdateReason": "position 799m"
+      "lastEnergyLevel": 323,
+      "lastUpdateReason": "position 189m"
     },
     "FTL1853": {
       "position": {
-        "lat": 45.51853,
-        "lon": -73.592072
+        "lat": 45.535791,
+        "lon": -73.568203
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 131,
-      "lastUpdateReason": "position 2240m"
+      "lastEnergyLevel": 129,
+      "lastUpdateReason": "position 2672m"
     },
     "FTK6848": {
       "position": {
-        "lat": 45.550519,
-        "lon": -73.590666
+        "lat": 45.527528,
+        "lon": -73.585598
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 204,
-      "lastUpdateReason": "position 9329m"
+      "lastEnergyLevel": 193,
+      "lastUpdateReason": "position 2587m"
     },
     "FTK9753": {
       "position": {
@@ -3448,23 +3448,23 @@
     },
     "FTL1419": {
       "position": {
-        "lat": 45.520154,
-        "lon": -73.56679
+        "lat": 45.511475,
+        "lon": -73.575983
       },
-      "lastUpdate": "2026-12-25T09:11:49.912Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 83,
-      "lastUpdateReason": "position 1606m"
+      "lastEnergyLevel": 381,
+      "lastUpdateReason": "position 1202m"
     },
     "FTK9778": {
       "position": {
-        "lat": 45.518492,
-        "lon": -73.574102
+        "lat": 45.5185,
+        "lon": -73.574148
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 339,
-      "lastUpdateReason": "position 3229m"
+      "lastEnergyLevel": 202,
+      "lastUpdateReason": "energie 137%"
     },
     "FTL1440": {
       "position": {
@@ -3498,13 +3498,13 @@
     },
     "FTL1395": {
       "position": {
-        "lat": 45.483222,
-        "lon": -73.577421
+        "lat": 45.519631,
+        "lon": -73.578203
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 65,
-      "lastUpdateReason": "position 232m"
+      "lastEnergyLevel": 59,
+      "lastUpdateReason": "position 4049m"
     },
     "FTL8683": {
       "position": {
@@ -3597,13 +3597,13 @@
     },
     "FTK9793": {
       "position": {
-        "lat": 45.489916,
-        "lon": -73.583077
+        "lat": 45.544987,
+        "lon": -73.637612
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 450,
-      "lastUpdateReason": "position 1138m"
+      "lastEnergyLevel": 254,
+      "lastUpdateReason": "position 7453m"
     },
     "FTL1474": {
       "position": {
@@ -3667,13 +3667,13 @@
     },
     "FTK9431": {
       "position": {
-        "lat": 45.535465,
-        "lon": -73.571244
+        "lat": 45.487671,
+        "lon": -73.567181
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 225,
-      "lastUpdateReason": "position 1579m"
+      "lastEnergyLevel": 180,
+      "lastUpdateReason": "position 5324m"
     },
     "FTL1235": {
       "position": {
@@ -3697,13 +3697,13 @@
     },
     "FTL1185": {
       "position": {
-        "lat": 45.553112,
-        "lon": -73.535044
+        "lat": 45.555343,
+        "lon": -73.529427
       },
-      "lastUpdate": "2026-12-21T23:40:05.683Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 222,
-      "lastUpdateReason": "position 2516m"
+      "lastEnergyLevel": 98,
+      "lastUpdateReason": "position 503m"
     },
     "FTL1956": {
       "position": {
@@ -3737,18 +3737,18 @@
     },
     "FTL9894": {
       "position": {
-        "lat": 45.51251,
-        "lon": -73.626521
+        "lat": 45.51281,
+        "lon": -73.627556
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 297,
-      "lastUpdateReason": "position 252m"
+      "lastEnergyLevel": 248,
+      "lastUpdateReason": "energie 49%"
     },
     "FTL1222": {
       "position": {
-        "lat": 45.513786,
-        "lon": -73.549192
+        "lat": 45.5138,
+        "lon": -73.549193
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -3757,23 +3757,23 @@
     },
     "FTK7086": {
       "position": {
-        "lat": 45.48027,
-        "lon": -73.579414
+        "lat": 45.549664,
+        "lon": -73.563154
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
       "lastEnergyLevel": 462,
-      "lastUpdateReason": "position 4137m"
+      "lastUpdateReason": "position 7820m"
     },
     "FTK9762": {
       "position": {
-        "lat": 45.561261,
-        "lon": -73.584224
+        "lat": 45.5607,
+        "lon": -73.586206
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 185,
-      "lastUpdateReason": "position 3796m"
+      "lastEnergyLevel": 131,
+      "lastUpdateReason": "position 166m"
     },
     "FTK6956": {
       "position": {
@@ -3797,13 +3797,13 @@
     },
     "FTL7612": {
       "position": {
-        "lat": 45.535862,
-        "lon": -73.60454
+        "lat": 45.542179,
+        "lon": -73.541915
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 513,
-      "lastUpdateReason": "position 414m"
+      "lastEnergyLevel": 494,
+      "lastUpdateReason": "position 4928m"
     },
     "FTL2035": {
       "position": {
@@ -3826,13 +3826,13 @@
     },
     "FTL1844": {
       "position": {
-        "lat": 45.527173,
-        "lon": -73.552267
+        "lat": 45.530565,
+        "lon": -73.555767
       },
-      "lastUpdate": "2026-12-26T22:46:48.001Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 133,
-      "lastUpdateReason": "position 4808m"
+      "lastEnergyLevel": 425,
+      "lastUpdateReason": "position 465m"
     },
     "FTL1377": {
       "position": {
@@ -3846,13 +3846,13 @@
     },
     "FTL1532": {
       "position": {
-        "lat": 45.548659,
-        "lon": -73.599092
+        "lat": 45.553024,
+        "lon": -73.541273
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 46,
-      "lastUpdateReason": "position 4517m"
+      "lastEnergyLevel": 33,
+      "lastUpdateReason": "position 4528m"
     },
     "FTK9155": {
       "position": {
@@ -3866,23 +3866,23 @@
     },
     "FTK9641": {
       "position": {
-        "lat": 45.545987,
-        "lon": -73.560201
+        "lat": 45.545647,
+        "lon": -73.562531
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 285,
-      "lastUpdateReason": "position 2493m"
+      "lastEnergyLevel": 256,
+      "lastUpdateReason": "position 185m"
     },
     "FTK7057": {
       "position": {
-        "lat": 45.532518,
-        "lon": -73.604065
+        "lat": 45.524956,
+        "lon": -73.586403
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 1047m"
+      "lastUpdateReason": "position 1612m"
     },
     "FTL1388": {
       "position": {
@@ -3896,13 +3896,13 @@
     },
     "FTN1007": {
       "position": {
-        "lat": 45.53309,
-        "lon": -73.622209
+        "lat": 45.521536,
+        "lon": -73.561955
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 495,
-      "lastUpdateReason": "energie 21%"
+      "lastEnergyLevel": 454,
+      "lastUpdateReason": "position 4866m"
     },
     "FTL1811": {
       "position": {
@@ -3926,13 +3926,13 @@
     },
     "FTL2043": {
       "position": {
-        "lat": 45.51533,
-        "lon": -73.577855
+        "lat": 45.4985,
+        "lon": -73.624942
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 811m"
+      "lastEnergyLevel": 425,
+      "lastUpdateReason": "position 4119m"
     },
     "FTL1977": {
       "position": {
@@ -3966,13 +3966,13 @@
     },
     "FTL1487": {
       "position": {
-        "lat": 45.546011,
-        "lon": -73.551014
+        "lat": 45.480863,
+        "lon": -73.576419
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 256,
-      "lastUpdateReason": "position 835m"
+      "lastEnergyLevel": 249,
+      "lastUpdateReason": "position 7510m"
     },
     "FTL2100": {
       "position": {
@@ -3996,13 +3996,13 @@
     },
     "FTK9656": {
       "position": {
-        "lat": 45.560216,
-        "lon": -73.575128
+        "lat": 45.531592,
+        "lon": -73.57401
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 134,
-      "lastUpdateReason": "position 1363m"
+      "lastEnergyLevel": 122,
+      "lastUpdateReason": "position 3184m"
     },
     "FTK6923": {
       "position": {
@@ -4016,23 +4016,23 @@
     },
     "FTK6917": {
       "position": {
-        "lat": 45.532012,
-        "lon": -73.56582
+        "lat": 45.486336,
+        "lon": -73.63155
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 87,
-      "lastUpdateReason": "position 4865m"
+      "lastEnergyLevel": 487,
+      "lastUpdateReason": "position 7213m"
     },
     "FTK9702": {
       "position": {
-        "lat": 45.544952,
-        "lon": -73.536378
+        "lat": 45.528939,
+        "lon": -73.574194
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 224,
-      "lastUpdateReason": "position 947m"
+      "lastEnergyLevel": 183,
+      "lastUpdateReason": "position 3442m"
     },
     "FTK9708": {
       "position": {
@@ -4075,13 +4075,13 @@
     },
     "FTN1012": {
       "position": {
-        "lat": 45.552443,
-        "lon": -73.575546
+        "lat": 45.552679,
+        "lon": -73.572018
       },
-      "lastUpdate": "2026-12-27T02:00:06.436Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 325,
-      "lastUpdateReason": "position 4855m"
+      "lastEnergyLevel": 300,
+      "lastUpdateReason": "position 276m"
     },
     "FTK8558": {
       "position": {
@@ -4145,13 +4145,13 @@
     },
     "FTL9070": {
       "position": {
-        "lat": 45.505057,
-        "lon": -73.567015
+        "lat": 45.5479,
+        "lon": -73.591245
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 110,
-      "lastUpdateReason": "position 2383m"
+      "lastEnergyLevel": 50,
+      "lastUpdateReason": "position 5124m"
     },
     "FTK9699": {
       "position": {
@@ -4175,13 +4175,13 @@
     },
     "FTK8561": {
       "position": {
-        "lat": 45.53804,
-        "lon": -73.611547
+        "lat": 45.553339,
+        "lon": -73.557515
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 480,
-      "lastUpdateReason": "position 5861m"
+      "lastEnergyLevel": 434,
+      "lastUpdateReason": "position 4539m"
     },
     "FTL1351": {
       "position": {
@@ -4205,33 +4205,33 @@
     },
     "FTK9790": {
       "position": {
-        "lat": 45.539692,
-        "lon": -73.580216
+        "lat": 45.564931,
+        "lon": -73.570686
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 291,
-      "lastUpdateReason": "position 2461m"
+      "lastEnergyLevel": 239,
+      "lastUpdateReason": "position 2903m"
     },
     "FTK6962": {
       "position": {
-        "lat": 45.5231,
-        "lon": -73.606572
+        "lat": 45.52791,
+        "lon": -73.597932
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 303,
-      "lastUpdateReason": "position 492m"
+      "lastEnergyLevel": 301,
+      "lastUpdateReason": "position 860m"
     },
     "FTL1403": {
       "position": {
-        "lat": 45.529509,
-        "lon": -73.570505
+        "lat": 45.536212,
+        "lon": -73.612373
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 450,
-      "lastUpdateReason": "position 1437m"
+      "lastEnergyLevel": 440,
+      "lastUpdateReason": "position 3345m"
     },
     "FTK6946": {
       "position": {
@@ -4245,13 +4245,13 @@
     },
     "FTL1364": {
       "position": {
-        "lat": 45.55454,
-        "lon": -73.60028
+        "lat": 45.554058,
+        "lon": -73.601056
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 133,
-      "lastUpdateReason": "position 578m"
+      "lastEnergyLevel": 102,
+      "lastUpdateReason": "energie 31%"
     },
     "FTK9149": {
       "position": {
@@ -4265,23 +4265,23 @@
     },
     "FTL9890": {
       "position": {
-        "lat": 45.510258,
-        "lon": -73.564567
+        "lat": 45.558194,
+        "lon": -73.535086
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 297,
-      "lastUpdateReason": "position 1273m"
+      "lastEnergyLevel": 280,
+      "lastUpdateReason": "position 5804m"
     },
     "FTK9618": {
       "position": {
-        "lat": 45.533332,
-        "lon": -73.566565
+        "lat": 45.490859,
+        "lon": -73.631952
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 135,
-      "lastUpdateReason": "position 247m"
+      "lastEnergyLevel": 86,
+      "lastUpdateReason": "position 6947m"
     },
     "FTK9660": {
       "position": {
@@ -4315,13 +4315,13 @@
     },
     "FTK9801": {
       "position": {
-        "lat": 45.529398,
-        "lon": -73.626525
+        "lat": 45.534064,
+        "lon": -73.615007
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 43,
-      "lastUpdateReason": "position 340m"
+      "lastEnergyLevel": 41,
+      "lastUpdateReason": "position 1036m"
     },
     "FTL9896": {
       "position": {
@@ -4345,13 +4345,13 @@
     },
     "FTL1322": {
       "position": {
-        "lat": 45.520496,
-        "lon": -73.600682
+        "lat": 45.53266,
+        "lon": -73.608316
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 85,
-      "lastUpdateReason": "position 398m"
+      "lastEnergyLevel": 78,
+      "lastUpdateReason": "position 1478m"
     },
     "FTK6953": {
       "position": {
@@ -4365,13 +4365,13 @@
     },
     "FTL9882": {
       "position": {
-        "lat": 45.490957,
-        "lon": -73.648272
+        "lat": 45.491695,
+        "lon": -73.63695
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 384,
-      "lastUpdateReason": "energie 45%"
+      "lastEnergyLevel": 223,
+      "lastUpdateReason": "position 886m"
     },
     "FTL1832": {
       "position": {
@@ -4415,13 +4415,13 @@
     },
     "FTL1465": {
       "position": {
-        "lat": 45.526428,
-        "lon": -73.585249
+        "lat": 45.525893,
+        "lon": -73.585523
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 158,
-      "lastUpdateReason": "position 7982m"
+      "lastEnergyLevel": 121,
+      "lastUpdateReason": "energie 37%"
     },
     "FTK9412": {
       "position": {
@@ -4455,23 +4455,23 @@
     },
     "FTL1190": {
       "position": {
-        "lat": 45.526927,
-        "lon": -73.585652
+        "lat": 45.531541,
+        "lon": -73.605939
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 373,
-      "lastUpdateReason": "position 3359m"
+      "lastEnergyLevel": 368,
+      "lastUpdateReason": "position 1661m"
     },
     "FTK9686": {
       "position": {
-        "lat": 45.500393,
-        "lon": -73.579964
+        "lat": 45.471514,
+        "lon": -73.625568
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 318,
-      "lastUpdateReason": "position 3739m"
+      "lastEnergyLevel": 310,
+      "lastUpdateReason": "position 4791m"
     },
     "FTK9674": {
       "position": {
@@ -4495,43 +4495,43 @@
     },
     "FTL1797": {
       "position": {
-        "lat": 45.545518,
-        "lon": -73.611847
+        "lat": 45.551024,
+        "lon": -73.617746
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 122,
-      "lastUpdateReason": "position 604m"
+      "lastEnergyLevel": 101,
+      "lastUpdateReason": "position 765m"
     },
     "FTK9458": {
       "position": {
-        "lat": 45.530272,
-        "lon": -73.571059
+        "lat": 45.5218,
+        "lon": -73.56397
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 176,
-      "lastUpdateReason": "energie 22%"
+      "lastEnergyLevel": 146,
+      "lastUpdateReason": "position 1092m"
     },
     "FTK6898": {
       "position": {
-        "lat": 45.487414,
-        "lon": -73.577173
+        "lat": 45.493735,
+        "lon": -73.581535
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 375,
-      "lastUpdateReason": "energie 9%"
+      "lastEnergyLevel": 328,
+      "lastUpdateReason": "position 781m"
     },
     "FTL1483": {
       "position": {
-        "lat": 45.528349,
-        "lon": -73.620443
+        "lat": 45.476256,
+        "lon": -73.604784
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 27,
-      "lastUpdateReason": "position 3876m"
+      "lastEnergyLevel": 238,
+      "lastUpdateReason": "position 5920m"
     },
     "FTL1368": {
       "position": {
@@ -4565,8 +4565,8 @@
     },
     "FTK9816": {
       "position": {
-        "lat": 45.483043,
-        "lon": -73.559583
+        "lat": 45.483008,
+        "lon": -73.559639
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -4575,33 +4575,33 @@
     },
     "FTL9900": {
       "position": {
-        "lat": 45.510499,
-        "lon": -73.561458
+        "lat": 45.546638,
+        "lon": -73.553235
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 143,
-      "lastUpdateReason": "position 5185m"
+      "lastEnergyLevel": 127,
+      "lastUpdateReason": "position 4069m"
     },
     "FTK9547": {
       "position": {
-        "lat": 45.522421,
-        "lon": -73.608749
+        "lat": 45.541891,
+        "lon": -73.572561
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 125,
-      "lastUpdateReason": "energie 30%"
+      "lastEnergyLevel": 116,
+      "lastUpdateReason": "position 3554m"
     },
     "FTK9432": {
       "position": {
-        "lat": 45.52399,
-        "lon": -73.614139
+        "lat": 45.519698,
+        "lon": -73.617782
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 431,
-      "lastUpdateReason": "position 103m"
+      "lastEnergyLevel": 161,
+      "lastUpdateReason": "position 555m"
     },
     "FTK9435": {
       "position": {
@@ -4625,13 +4625,13 @@
     },
     "FTK7033": {
       "position": {
-        "lat": 45.543355,
-        "lon": -73.637004
+        "lat": 45.542501,
+        "lon": -73.631776
       },
-      "lastUpdate": "2026-12-24T09:30:44.980Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 237,
-      "lastUpdateReason": "position 6518m"
+      "lastEnergyLevel": 272,
+      "lastUpdateReason": "position 418m"
     },
     "FTK9498": {
       "position": {
@@ -4665,33 +4665,33 @@
     },
     "FTL2034": {
       "position": {
-        "lat": 45.538241,
-        "lon": -73.609824
+        "lat": 45.531831,
+        "lon": -73.574635
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 326,
-      "lastUpdateReason": "position 4871m"
+      "lastEnergyLevel": 304,
+      "lastUpdateReason": "position 2832m"
     },
     "FTL1524": {
       "position": {
-        "lat": 45.529471,
-        "lon": -73.571482
+        "lat": 45.550487,
+        "lon": -73.590679
       },
-      "lastUpdate": "2026-12-26T19:08:26.179Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 191,
-      "lastUpdateReason": "position 3176m"
+      "lastEnergyLevel": 287,
+      "lastUpdateReason": "position 2774m"
     },
     "FTL8759": {
       "position": {
-        "lat": 45.475716,
-        "lon": -73.589374
+        "lat": 45.460985,
+        "lon": -73.587336
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 50,
-      "lastUpdateReason": "energie 12%"
+      "lastEnergyLevel": 25,
+      "lastUpdateReason": "position 1646m"
     },
     "FTN1459": {
       "position": {
@@ -4715,8 +4715,8 @@
     },
     "FTK6935": {
       "position": {
-        "lat": 45.540946,
-        "lon": -73.628434
+        "lat": 45.540933,
+        "lon": -73.628433
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -4735,23 +4735,23 @@
     },
     "FTL7618": {
       "position": {
-        "lat": 45.530344,
-        "lon": -73.589293
+        "lat": 45.531569,
+        "lon": -73.578045
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 228,
-      "lastUpdateReason": "position 352m"
+      "lastEnergyLevel": 201,
+      "lastUpdateReason": "position 887m"
     },
     "FTL1905": {
       "position": {
-        "lat": 45.555228,
-        "lon": -73.601936
+        "lat": 45.553149,
+        "lon": -73.602749
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 153,
-      "lastUpdateReason": "energie 11%"
+      "lastEnergyLevel": 110,
+      "lastUpdateReason": "position 240m"
     },
     "FTL9888": {
       "position": {
@@ -4765,23 +4765,23 @@
     },
     "FTL9059": {
       "position": {
-        "lat": 45.547808,
-        "lon": -73.578066
+        "lat": 45.568411,
+        "lon": -73.567818
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 173,
-      "lastUpdateReason": "energie 19%"
+      "lastEnergyLevel": 150,
+      "lastUpdateReason": "position 2426m"
     },
     "FTL2010": {
       "position": {
-        "lat": 45.546855,
-        "lon": -73.553589
+        "lat": 45.538151,
+        "lon": -73.566527
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 277m"
+      "lastEnergyLevel": 292,
+      "lastUpdateReason": "position 1397m"
     },
     "FTL2114": {
       "position": {
@@ -4795,23 +4795,23 @@
     },
     "FTL1530": {
       "position": {
-        "lat": 45.541158,
-        "lon": -73.63664
+        "lat": 45.536032,
+        "lon": -73.609339
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
       "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 6415m"
+      "lastUpdateReason": "position 2201m"
     },
     "FTL2068": {
       "position": {
-        "lat": 45.553252,
-        "lon": -73.557376
+        "lat": 45.529911,
+        "lon": -73.574419
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 69,
-      "lastUpdateReason": "position 216m"
+      "lastEnergyLevel": 56,
+      "lastUpdateReason": "position 2915m"
     },
     "FTL1342": {
       "position": {
@@ -4845,13 +4845,13 @@
     },
     "FTL5078": {
       "position": {
-        "lat": 45.520245,
-        "lon": -73.553627
+        "lat": 45.503858,
+        "lon": -73.553732
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 509,
-      "lastUpdateReason": "position 6513m"
+      "lastEnergyLevel": 494,
+      "lastUpdateReason": "position 1822m"
     },
     "FTL1458": {
       "position": {
@@ -4865,23 +4865,23 @@
     },
     "FTL2063": {
       "position": {
-        "lat": 45.541819,
-        "lon": -73.610732
+        "lat": 45.541958,
+        "lon": -73.61089
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 335,
-      "lastUpdateReason": "position 650m"
+      "lastEnergyLevel": 306,
+      "lastUpdateReason": "energie 29%"
     },
     "FTL2118": {
       "position": {
-        "lat": 45.539743,
-        "lon": -73.580208
+        "lat": 45.539262,
+        "lon": -73.579251
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 290,
-      "lastUpdateReason": "position 507m"
+      "lastEnergyLevel": 116,
+      "lastUpdateReason": "energie 174%"
     },
     "FTL1489": {
       "position": {
@@ -4895,8 +4895,8 @@
     },
     "FTL2019": {
       "position": {
-        "lat": 45.517364,
-        "lon": -73.592817
+        "lat": 45.517592,
+        "lon": -73.592809
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -4915,13 +4915,13 @@
     },
     "FTL1796": {
       "position": {
-        "lat": 45.514969,
-        "lon": -73.570806
+        "lat": 45.518102,
+        "lon": -73.574662
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 167,
-      "lastUpdateReason": "position 193m"
+      "lastEnergyLevel": 151,
+      "lastUpdateReason": "position 460m"
     },
     "FTL1860": {
       "position": {
@@ -4955,13 +4955,13 @@
     },
     "FTK9112": {
       "position": {
-        "lat": 45.533366,
-        "lon": -73.583619
+        "lat": 45.538955,
+        "lon": -73.608196
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 479,
-      "lastUpdateReason": "position 1171m"
+      "lastEnergyLevel": 465,
+      "lastUpdateReason": "position 2013m"
     },
     "FTK9489": {
       "position": {
@@ -5055,33 +5055,33 @@
     },
     "FTL8699": {
       "position": {
-        "lat": 45.523819,
-        "lon": -73.614478
+        "lat": 45.522907,
+        "lon": -73.617683
       },
-      "lastUpdate": "2026-12-24T09:30:44.980Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 51,
-      "lastUpdateReason": "position 3296m"
+      "lastEnergyLevel": 269,
+      "lastUpdateReason": "position 269m"
     },
     "FTL9085": {
       "position": {
-        "lat": 45.556638,
-        "lon": -73.563842
+        "lat": 45.474124,
+        "lon": -73.641842
       },
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 313,
-      "lastUpdateReason": "position 589m"
+      "lastEnergyLevel": 292,
+      "lastUpdateReason": "position 11005m"
     },
     "FTL1334": {
       "position": {
-        "lat": 45.534239,
-        "lon": -73.608961
+        "lat": 45.535528,
+        "lon": -73.613365
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 113,
-      "lastUpdateReason": "position 4040m"
+      "lastEnergyLevel": 104,
+      "lastUpdateReason": "position 372m"
     },
     "FTL9884": {
       "position": {
@@ -5095,13 +5095,13 @@
     },
     "FTN1015": {
       "position": {
-        "lat": 45.49966,
-        "lon": -73.620937
+        "lat": 45.536678,
+        "lon": -73.564972
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 286,
-      "lastUpdateReason": "position 3848m"
+      "lastEnergyLevel": 250,
+      "lastUpdateReason": "position 5996m"
     },
     "FTK9701": {
       "position": {
@@ -5125,18 +5125,18 @@
     },
     "FTK8570": {
       "position": {
-        "lat": 45.453397,
-        "lon": -73.593173
+        "lat": 45.452259,
+        "lon": -73.590479
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 267,
-      "lastUpdateReason": "position 623m"
+      "lastEnergyLevel": 250,
+      "lastUpdateReason": "position 245m"
     },
     "FTL1883": {
       "position": {
-        "lat": 45.501701,
-        "lon": -73.565613
+        "lat": 45.501804,
+        "lon": -73.56531
       },
       "lastUpdate": "2026-12-28T06:10:36.828Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
@@ -5145,13 +5145,13 @@
     },
     "FTK9142": {
       "position": {
-        "lat": 45.554605,
-        "lon": -73.590348
+        "lat": 45.526447,
+        "lon": -73.585347
       },
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 482,
-      "lastUpdateReason": "position 4439m"
+      "lastEnergyLevel": 476,
+      "lastUpdateReason": "position 3155m"
     },
     "FTK8560": {
       "position": {
@@ -5165,13 +5165,13 @@
     },
     "FTL1886": {
       "position": {
-        "lat": 45.523939,
-        "lon": -73.613899
+        "lat": 45.495141,
+        "lon": -73.5656
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 412,
-      "lastUpdateReason": "position 1960m"
+      "lastEnergyLevel": 315,
+      "lastUpdateReason": "position 4942m"
     },
     "FTK7073": {
       "position": {
@@ -5185,13 +5185,13 @@
     },
     "FTK7005": {
       "position": {
-        "lat": 45.536888,
-        "lon": -73.574167
+        "lat": 45.537109,
+        "lon": -73.573047
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T03:41:44.761Z",
-      "lastEnergyLevel": 190,
-      "lastUpdateReason": "position 6401m"
+      "lastEnergyLevel": 147,
+      "lastUpdateReason": "energie 43%"
     },
     "FTK9635": {
       "position": {
@@ -5225,38 +5225,38 @@
     },
     "FTL8747": {
       "position": {
-        "lat": 45.494362,
-        "lon": -73.650777
+        "lat": 45.545612,
+        "lon": -73.637088
       },
-      "lastUpdate": "2026-12-27T15:40:42.504Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T01:13:21.833Z",
-      "lastEnergyLevel": 280,
-      "lastUpdateReason": "position 6465m"
+      "lastEnergyLevel": 486,
+      "lastUpdateReason": "position 5798m"
     },
     "FTK9711": {
       "position": {
-        "lat": 45.519596,
-        "lon": -73.593308
+        "lat": 45.559241,
+        "lon": -73.537977
       },
-      "lastUpdate": "2026-12-23T22:17:25.552Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 337,
-      "lastUpdateReason": "position 2413m"
+      "lastEnergyLevel": 214,
+      "lastUpdateReason": "position 6165m"
     },
     "FTK9466": {
       "position": {
-        "lat": 45.553696,
-        "lon": -73.53708
+        "lat": 45.556914,
+        "lon": -73.531154
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
       "firstSeen": "2025-09-26T00:41:43.491Z",
-      "lastEnergyLevel": 349,
-      "lastUpdateReason": "position 569m"
+      "lastEnergyLevel": 305,
+      "lastUpdateReason": "position 584m"
     },
     "FTK9152": {
       "position": {
-        "lat": 45.557061,
-        "lon": -73.589873
+        "lat": 45.557109,
+        "lon": -73.589876
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "lastEnergyLevel": 112,
@@ -5264,8 +5264,8 @@
     },
     "FTL1221": {
       "position": {
-        "lat": 45.488153,
-        "lon": -73.623755
+        "lat": 45.488174,
+        "lon": -73.623869
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "lastEnergyLevel": 296,
@@ -5273,17 +5273,17 @@
     },
     "FTL1397": {
       "position": {
-        "lat": 45.538961,
-        "lon": -73.622009
+        "lat": 45.536784,
+        "lon": -73.619586
       },
-      "lastUpdate": "2026-12-26T07:51:32.433Z",
-      "lastEnergyLevel": 210,
-      "lastUpdateReason": "position 10006m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 126,
+      "lastUpdateReason": "position 307m"
     },
     "FTL1822": {
       "position": {
-        "lat": 45.528159,
-        "lon": -73.564247
+        "lat": 45.528184,
+        "lon": -73.564248
       },
       "lastUpdate": "2026-12-28T06:10:36.828Z",
       "lastEnergyLevel": 154,
@@ -5309,8 +5309,8 @@
     },
     "FTK6893": {
       "position": {
-        "lat": 45.526757,
-        "lon": -73.584186
+        "lat": 45.526753,
+        "lon": -73.584187
       },
       "lastUpdate": "2026-12-28T16:57:12.303Z",
       "lastEnergyLevel": 216,
@@ -5336,17 +5336,17 @@
     },
     "FTL9093": {
       "position": {
-        "lat": 45.558031,
-        "lon": -73.590687
+        "lat": 45.558251,
+        "lon": -73.5941
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastEnergyLevel": 112,
-      "lastUpdateReason": "position 2180m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 478,
+      "lastUpdateReason": "position 267m"
     },
     "FTK9810": {
       "position": {
-        "lat": 45.566066,
-        "lon": -73.574435
+        "lat": 45.566062,
+        "lon": -73.574407
       },
       "lastUpdate": "2026-12-27T20:10:55.018Z",
       "lastEnergyLevel": 78,
@@ -5363,21 +5363,21 @@
     },
     "FTK9115": {
       "position": {
-        "lat": 45.49977,
-        "lon": -73.583732
+        "lat": 45.486881,
+        "lon": -73.577658
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
-      "lastEnergyLevel": 158,
-      "lastUpdateReason": "position 2800m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 152,
+      "lastUpdateReason": "position 1509m"
     },
     "FTL1534": {
       "position": {
         "lat": 45.548053,
-        "lon": -73.549394
+        "lon": -73.549397
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
-      "lastEnergyLevel": 403,
-      "lastUpdateReason": "position 229m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 412,
+      "lastUpdateReason": "energie 9%"
     },
     "FTK9784": {
       "position": {
@@ -5390,12 +5390,12 @@
     },
     "FTK9760": {
       "position": {
-        "lat": 45.491306,
-        "lon": -73.562887
+        "lat": 45.523127,
+        "lon": -73.589936
       },
-      "lastUpdate": "2026-12-25T02:13:51.035Z",
-      "lastEnergyLevel": 152,
-      "lastUpdateReason": "position 3519m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 450,
+      "lastUpdateReason": "position 4119m"
     },
     "FTK9559": {
       "position": {
@@ -5426,66 +5426,66 @@
     },
     "FTL2055": {
       "position": {
-        "lat": 45.527918,
-        "lon": -73.587844
+        "lat": 45.510271,
+        "lon": -73.561659
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
-      "lastEnergyLevel": 113,
-      "lastUpdateReason": "position 167m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 88,
+      "lastUpdateReason": "position 2831m"
     },
     "FTK9802": {
       "position": {
-        "lat": 45.546607,
-        "lon": -73.550748
+        "lat": 45.502097,
+        "lon": -73.63613
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastEnergyLevel": 388,
-      "lastUpdateReason": "position 867m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 328,
+      "lastUpdateReason": "position 8291m"
     },
     "FTL1962": {
       "position": {
-        "lat": 45.519534,
-        "lon": -73.610661
+        "lat": 45.520966,
+        "lon": -73.603673
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
-      "lastEnergyLevel": 221,
-      "lastUpdateReason": "position 315m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 212,
+      "lastUpdateReason": "position 567m"
     },
     "FTL1841": {
       "position": {
-        "lat": 45.521185,
-        "lon": -73.553418
+        "lat": 45.53879,
+        "lon": -73.582513
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastEnergyLevel": 35,
-      "lastUpdateReason": "position 2387m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 127,
+      "lastUpdateReason": "position 2995m"
     },
     "FTK6930": {
       "position": {
-        "lat": 45.530939,
-        "lon": -73.566166
+        "lat": 45.481947,
+        "lon": -73.563998
       },
-      "lastUpdate": "2026-12-23T03:33:21.717Z",
-      "lastEnergyLevel": 275,
-      "lastUpdateReason": "position 1926m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 249,
+      "lastUpdateReason": "position 5450m"
     },
     "FTK8573": {
       "position": {
-        "lat": 45.543069,
-        "lon": -73.633608
+        "lat": 45.541972,
+        "lon": -73.624575
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
-      "lastEnergyLevel": 134,
-      "lastUpdateReason": "position 6390m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 100,
+      "lastUpdateReason": "position 714m"
     },
     "FTL1799": {
       "position": {
-        "lat": 45.536412,
-        "lon": -73.562295
+        "lat": 45.543175,
+        "lon": -73.566647
       },
-      "lastUpdate": "2026-12-26T19:08:26.179Z",
-      "lastEnergyLevel": 328,
-      "lastUpdateReason": "position 220m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 291,
+      "lastUpdateReason": "position 825m"
     },
     "FTK9730": {
       "position": {
@@ -5507,12 +5507,12 @@
     },
     "FTK7077": {
       "position": {
-        "lat": 45.53088,
-        "lon": -73.557465
+        "lat": 45.547481,
+        "lon": -73.553511
       },
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastEnergyLevel": 402,
-      "lastUpdateReason": "position 4382m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 319,
+      "lastUpdateReason": "position 1871m"
     },
     "FTK6920": {
       "position": {
@@ -5534,12 +5534,12 @@
     },
     "FTL1472": {
       "position": {
-        "lat": 45.543983,
-        "lon": -73.576673
+        "lat": 45.532398,
+        "lon": -73.571812
       },
-      "lastUpdate": "2026-12-16T07:46:26.708Z",
-      "lastEnergyLevel": 181,
-      "lastUpdateReason": "position 3702m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 318,
+      "lastUpdateReason": "position 1343m"
     },
     "FTK9689": {
       "position": {
@@ -5552,21 +5552,21 @@
     },
     "FTL1352": {
       "position": {
-        "lat": 45.56637,
-        "lon": -73.592695
+        "lat": 45.5672,
+        "lon": -73.582803
       },
-      "lastUpdate": "2026-12-23T22:17:25.552Z",
-      "lastEnergyLevel": 198,
-      "lastUpdateReason": "position 1018m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 152,
+      "lastUpdateReason": "position 776m"
     },
     "FTL1830": {
       "position": {
-        "lat": 45.528309,
-        "lon": -73.55581
+        "lat": 45.54432,
+        "lon": -73.555828
       },
-      "lastUpdate": "2026-12-28T00:01:02.959Z",
-      "lastEnergyLevel": 201,
-      "lastUpdateReason": "position 1740m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 188,
+      "lastUpdateReason": "position 1780m"
     },
     "FTK9695": {
       "position": {
@@ -5588,12 +5588,12 @@
     },
     "FTK7014": {
       "position": {
-        "lat": 45.485547,
-        "lon": -73.636345
+        "lat": 45.514438,
+        "lon": -73.569618
       },
-      "lastUpdate": "2026-12-28T06:10:36.828Z",
-      "lastEnergyLevel": 487,
-      "lastUpdateReason": "position 408m"
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastEnergyLevel": 359,
+      "lastUpdateReason": "position 6113m"
     },
     "FTK8553": {
       "position": {
@@ -5669,8 +5669,8 @@
     },
     "FTL1795": {
       "position": {
-        "lat": 45.544856,
-        "lon": -73.546899
+        "lat": 45.544769,
+        "lon": -73.546974
       },
       "lastEnergyLevel": 254,
       "lastUpdate": "2026-12-28T06:10:36.828Z",
@@ -5678,8 +5678,8 @@
     },
     "FTL2097": {
       "position": {
-        "lat": 45.525262,
-        "lon": -73.584038
+        "lat": 45.525238,
+        "lon": -73.584049
       },
       "lastEnergyLevel": 360,
       "lastUpdate": "2026-12-28T00:01:02.959Z",
@@ -5687,12 +5687,12 @@
     },
     "FTL1525": {
       "position": {
-        "lat": 45.529414,
-        "lon": -73.571365
+        "lat": 45.533343,
+        "lon": -73.573221
       },
-      "lastEnergyLevel": 462,
-      "lastUpdate": "2026-12-27T20:10:55.018Z",
-      "lastUpdateReason": "position 1894m"
+      "lastEnergyLevel": 456,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 460m"
     },
     "FTK9831": {
       "position": {
@@ -5705,8 +5705,8 @@
     },
     "FTL9879": {
       "position": {
-        "lat": 45.522259,
-        "lon": -73.598309
+        "lat": 45.522285,
+        "lon": -73.598332
       },
       "lastEnergyLevel": 98,
       "lastUpdate": "2026-12-28T00:01:02.959Z",
@@ -5714,21 +5714,21 @@
     },
     "FTK7052": {
       "position": {
-        "lat": 45.549236,
-        "lon": -73.577847
+        "lat": 45.538408,
+        "lon": -73.605863
       },
-      "lastEnergyLevel": 315,
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
-      "lastUpdateReason": "position 2982m"
+      "lastEnergyLevel": 255,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 2492m"
     },
     "FTK6965": {
       "position": {
-        "lat": 45.468197,
-        "lon": -73.637093
+        "lat": 45.465976,
+        "lon": -73.629285
       },
-      "lastEnergyLevel": 188,
-      "lastUpdate": "2026-12-27T08:40:22.674Z",
-      "lastUpdateReason": "position 9239m"
+      "lastEnergyLevel": 140,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 657m"
     },
     "FTL1840": {
       "position": {
@@ -5741,12 +5741,12 @@
     },
     "FTK6874": {
       "position": {
-        "lat": 45.549372,
-        "lon": -73.593779
+        "lat": 45.525072,
+        "lon": -73.58369
       },
-      "lastEnergyLevel": 114,
-      "lastUpdate": "2026-12-26T22:46:48.001Z",
-      "lastUpdateReason": "position 544m"
+      "lastEnergyLevel": 100,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 2814m"
     },
     "FTK9773": {
       "position": {
@@ -5795,12 +5795,12 @@
     },
     "FTK9457": {
       "position": {
-        "lat": 45.522625,
-        "lon": -73.548439
+        "lat": 45.56048,
+        "lon": -73.544393
       },
-      "lastEnergyLevel": 257,
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastUpdateReason": "position 3001m"
+      "lastEnergyLevel": 228,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 4221m"
     },
     "FTL2030": {
       "position": {
@@ -5813,21 +5813,21 @@
     },
     "FTL1402": {
       "position": {
-        "lat": 45.5207,
-        "lon": -73.592733
+        "lat": 45.520724,
+        "lon": -73.592716
       },
-      "lastEnergyLevel": 402,
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastUpdateReason": "energie 21%"
+      "lastEnergyLevel": 399,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "energie 3%"
     },
     "FTK2002": {
       "position": {
-        "lat": 45.473485,
-        "lon": -73.585783
+        "lat": 45.473575,
+        "lon": -73.585988
       },
-      "lastEnergyLevel": 241,
-      "lastUpdate": "2026-12-28T16:57:12.303Z",
-      "lastUpdateReason": "position 1931m"
+      "lastEnergyLevel": 227,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "energie 14%"
     },
     "FTL1439": {
       "position": {
@@ -5894,12 +5894,12 @@
     },
     "FTL1410": {
       "position": {
-        "lat": 45.546924,
-        "lon": -73.577689
+        "lat": 45.461133,
+        "lon": -73.584038
       },
-      "lastEnergyLevel": 260,
-      "lastUpdate": "2026-12-21T07:42:37.689Z",
-      "lastUpdateReason": "position 315m"
+      "lastEnergyLevel": 241,
+      "lastUpdate": "2026-12-29T00:55:37.365Z",
+      "lastUpdateReason": "position 9552m"
     },
     "FTV1464": {
       "position": {
@@ -5929,5 +5929,5 @@
       "lastUpdateReason": "position 1305m"
     }
   },
-  "lastUpdate": "2026-12-28 11 h 57 min 12 s"
+  "lastUpdate": "2026-12-28 19 h 55 min 37 s"
 }
